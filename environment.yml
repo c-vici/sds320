@@ -27,6 +27,8 @@ dependencies:
   - numpy
   - pandas
   - matplotlib
+  - plotly
+  - ipywidgets
   - scikit-learn
   - scikit-image
   - tqdm
