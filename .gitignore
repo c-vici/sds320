@@ -4,11 +4,6 @@ __pycache__/
 *.gif
 data/raw/
 data/processed/
-results/
-api_key.txt
-
-api_key.txt
-
-api_key.txt
-
+data/training/
+results/predictions/
 api_key.txt

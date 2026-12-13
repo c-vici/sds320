@@ -1,0 +1,6 @@
+class,reference pixels,precision,recall,f1,iou
+still in production,131772,0.732,0.822,0.775,0.632
+open,61527,,0.0,0.0,0.0
+afforested,6884,,0.0,0.0,0.0
+agriculture,44000,0.203,0.001,0.001,0.001
+other,4230,,0.0,0.0,0.0
