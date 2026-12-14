@@ -23,7 +23,6 @@ In total two multiclass segmentation models and one binary segmentation model we
 The first multiclass semantic segmentation model (unmasked) considered the background when training while the second model (masked) used imagery that had been masked to the Syke polygons. In addition ignore_index=0 was set during training so that the masked out background was not being learned as a class. Only the masked model was applied in the end to the Sentinel-2 imagery of 2026 within the notebook 5_change_analysis_2021_2026 to answer my initial research question.
 
 ---
----
 ## Repository structure
 
 ### Data folder
@@ -70,7 +69,9 @@ The trained models are included in the repository, so the notebooks can be run w
 
 ---
 ## Results
-...
+Three models were trained. While the binary model separates sites still in production from all other regions, the two multiclass models used five after-use classes. Between the two multiclass semantic segmentation models, the masked model, trained on the Sentinel-2 imagery that is masked to the Syke polygons, performed much better than the unmasked model. The unmasked model only learned the class "still in production". Within the masked model, "still in production" works best but is overpredicted, while the class "afforested" failed almost completely. "Open" and "still in production" are often confused by the model and would need further data input for the multiclass model to better distinguish them.
+
+The masked model was then applied to the Sentinel-2 summer composite of 2026 and compared to its own predictions for 2021. Most of the change comes from "still in production", where most sites moved to the classes "agriculture" and "open", while the sites already predicted as "agriculture" and "open" remained almost the same. The predictions are only compared to each other, so without ground truth for 2026 the comparison also shows where the model disagrees with itself.
 
 ---
 ## Limitations
